@@ -77,3 +77,22 @@ button:hover {
 ul {
     padding-left: 20px;
 }
+
+/* мобильная оптимизация */
+
+@media (max-width:480px){
+
+h1{
+font-size:24px;
+}
+
+.card{
+padding:16px;
+}
+
+button{
+font-size:16px;
+padding:14px;
+}
+
+}
